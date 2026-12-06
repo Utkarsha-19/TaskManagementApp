@@ -37,8 +37,4 @@ A responsive task manager built with Python Flask, SQLite, HTML, CSS and JavaScr
    ```
 
 7. Open `http://127.0.0.1:5000` in your browser and create an account.
-
 The SQLite database (`tasks.db`) is created automatically on first run.
-
-## Before deployment
-Set a strong random `SECRET_KEY` environment variable. Do not use Flask debug mode in production. Use persistent storage for SQLite if deploying to a platform with an ephemeral filesystem; otherwise data may be lost on redeploy/restart.
